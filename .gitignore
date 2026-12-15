@@ -1,0 +1,12 @@
+# Thông số DB thật (chứa mật khẩu) — KHÔNG đưa lên GitHub
+config.php
+ 
+# Ảnh người dùng upload (giữ lại thư mục bằng .gitkeep)
+uploads/items/*
+uploads/avatars/*
+!uploads/items/.gitkeep
+!uploads/avatars/.gitkeep
+ 
+# File thử nghiệm tự tạo (README có hướng dẫn tạo lại)
+sample-images/shell.jpg
+sample-images/big-photo.jpg
